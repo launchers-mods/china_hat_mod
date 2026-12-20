@@ -12,13 +12,13 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.model.geom.ModelLayerLocation;
 import net.minecraft.client.renderer.entity.player.AvatarRenderer;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import org.lwjgl.glfw.GLFW;
 
 public class ChinaHatClient implements ClientModInitializer {
     public static boolean hatEnabled = true;
     public static final ModelLayerLocation HAT_LAYER =
-        new ModelLayerLocation(ResourceLocation.fromNamespaceAndPath("chinahat", "china_hat"), "main");
+        new ModelLayerLocation(Identifier.fromNamespaceAndPath("chinahat", "china_hat"), "main");
 
     @Override
     public void onInitializeClient() {
