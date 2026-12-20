@@ -13,7 +13,7 @@ import net.minecraft.resources.ResourceLocation;
 
 public class ChinaHatRenderLayer extends RenderLayer<AvatarRenderState, PlayerModel> {
     private static final ResourceLocation TEXTURE =
-        ResourceLocation.fromNamespaceAndPath("chinahat", "textures/entity/china_hat.png");
+        ResourceLocation.withDefaultNamespace("block/hay_block_side");
     private final ModelPart hat;
 
     public ChinaHatRenderLayer(RenderLayerParent<AvatarRenderState, PlayerModel> parent, EntityModelSet models) {
