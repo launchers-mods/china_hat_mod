@@ -1,9 +1,9 @@
 package ru.chinahat;
 
+import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.CubeListBuilder;
 import net.minecraft.client.model.geom.builders.LayerDefinition;
 import net.minecraft.client.model.geom.builders.MeshDefinition;
-import net.minecraft.client.model.geom.builders.PartPose;
 
 public final class ChinaHatModel {
     private ChinaHatModel() {}
